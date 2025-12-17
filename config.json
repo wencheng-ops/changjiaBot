@@ -1,0 +1,26 @@
+
+{
+  "username": "0936392842",
+  "password": "dc650226",
+  "use_cookies": true,
+  "cookies_file": "cookies.json",
+
+  "headless": false,
+  "test": 0,
+  "submit": 0,
+  "invoice": 0,
+
+  "reserve_at": "06:00",
+  "reserve_date": "2025-12-22",
+  "target_time_slot": "17",
+
+  "target_court": "羽球場_C",
+  "target_court_form_id": "",
+
+  "mobile_carrier": "/8GK7XNQ",
+  "ping_interval_sec": 600,
+  "pre_nav_seconds": 60,
+  "keepalive_refresh_interval_sec": 120,
+  "log_file": "changjia.log",
+  "debug_html": 1
+}
